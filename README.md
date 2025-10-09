@@ -34,10 +34,23 @@
 
 <h3 align="left">Projects:</h3>
 <p align="left"> 
+
+<a href="https://doom-sa.com/" target="_blank" rel="noreferrer">
+  <img src="https://www.google.com/s2/favicons?sz=64&domain=https://doom-sa.com/" alt="Doom" width="40" height="40">
+</a>
+
+<a href="https://babylon-market.com/" target="_blank" rel="noreferrer">
+  <img src="https://www.google.com/s2/favicons?sz=64&domain=https://babylon-market.com/" alt="babylon-market" width="40" height="40">
+</a>
+
+ <a href="https://arkanseifiya.com/" target="_blank" rel="noreferrer">
+  <img src="https://www.google.com/s2/favicons?sz=64&domain=https://arkanseifiya.com/" alt="arkanseifiya" width="40" height="40">
+</a>
+  
    <a href="https://dazzliing.com/" target="_blank" rel="noreferrer">
   <img src="https://www.google.com/s2/favicons?sz=64&domain=https://dazzliing.com" alt="dazzliing" width="40" height="40">
 </a>
-
+  
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
