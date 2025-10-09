@@ -32,6 +32,8 @@
   </div>
 </div>
 
+<h3 align="left">Projects:</h3>
+
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
   <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/376332/laravel.svg" alt="laravel" width="40" height="40"/> </a>
