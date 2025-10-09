@@ -33,6 +33,9 @@
 </div>
 
 <h3 align="left">Projects:</h3>
+<p align="left"> 
+   <a href="https://dazzliing.com/" target="_blank" rel="noreferrer"> <img src="https://dazzliing.com/favicon.ico" alt="dassliing" width="40" height="40"/> </a>
+</p>
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
