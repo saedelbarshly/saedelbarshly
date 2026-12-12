@@ -77,39 +77,6 @@ I stay with what I ship after launch. I monitor it, track down failures and keep
   </tr>
 </table>
 
-## Experience
-
-<table>
-  <tr>
-    <td width="70" align="center" valign="top"><img src="./assets/flairstech.png" width="48" alt="FlairsTech" /></td>
-    <td valign="top">
-      <b>Senior Software Developer</b> · <a href="https://www.linkedin.com/company/flairstech/">FlairsTech</a> <sub>· Aug 2026 – Nov 2026</sub><br/>
-      Built an async Python/FastAPI pipeline (OCR, chunking, embeddings, pgvector search) that made engineering documents searchable for an AI estimation product, plus an MCP server that gives AI agents scoped, audited access to project data.
-    </td>
-  </tr>
-  <tr>
-    <td width="70" align="center" valign="top"><img src="./assets/trueventures.jpeg" width="48" alt="True ventures" /></td>
-    <td valign="top">
-      <b>Backend Engineer</b> · <a href="https://alalmiyalhura.com">True ventures</a> <sub>· Nov 2024 – Jul 2026</sub><br/>
-      Kept services handling 100K+ daily requests at 99.9% uptime, cut p95 latency on the busiest endpoints by ~35% (Redis, N+1 fixes, indexes) and cut issue-resolution time by 30% with AI-assisted log triage.
-    </td>
-  </tr>
-  <tr>
-    <td width="70" align="center" valign="top"><img src="./assets/pickappo.jpg" width="48" alt="Pickappo" /></td>
-    <td valign="top">
-      <b>Backend Developer</b> · <a href="https://www.linkedin.com/company/pickappo/">Pickappo</a> <sub>· Jan 2024 – Oct 2024</sub><br/>
-      Backend for 100K+ daily orders across 50+ delivery apps and 300+ logistics companies; live location for 200K+ captains over RabbitMQ; partner onboarding cut from ~2 weeks to 3 days.
-    </td>
-  </tr>
-  <tr>
-    <td width="70" align="center" valign="top"><img src="./assets/techno.jpg" width="48" alt="Technomasr" /></td>
-    <td valign="top">
-      <b>Backend Developer</b> · <a href="https://www.linkedin.com/company/technomasr/">Technomasr For Web Solutions</a> <sub>· Mar 2023 – Dec 2023</sub><br/>
-      CRM, e-commerce and e-grocery backends for 5+ clients; cut the slowest MySQL queries by up to 60%.
-    </td>
-  </tr>
-</table>
-
 ## Tech stack
 
 **Languages**<br/>
@@ -132,6 +99,13 @@ I stay with what I ship after launch. I monitor it, track down failures and keep
 **Security** · OAuth 2.0, JWT, payment gateway integration, secure file upload & SHA-256 validation, audit logging
 
 **Practices** · System design, design patterns (Strategy, State, DTO), SOLID, unit & integration testing, code review, Agile/Scrum
+
+## GitHub activity
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=saedelbarshly&show_icons=true&count_private=true&hide=stars,contribs&show=prs_merged,reviews&hide_rank=true&hide_title=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="GitHub stats" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=saedelbarshly&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub streak" height="170" />
+</div>
 
 ## Education & certificates
 
