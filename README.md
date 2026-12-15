@@ -62,7 +62,7 @@ I stay with what I ship after launch. I monitor it, track down failures and keep
   </tr>
   <tr>
     <td width="90" align="center" valign="top">
-      <a href="https://babylon-market.com/"><img src="https://www.google.com/s2/favicons?sz=128&domain=babylon-market.com" width="64" alt="Babylon Market" /></a>
+      <a href="https://babylon-market.com/"><img src="./assets/babylon.svg" width="80" alt="Babylon Market" /></a>
     </td>
     <td valign="top">
       <b><a href="https://babylon-market.com/">Babylon Market</a></b> · B2B2C marketplace on web and mobile<br/>
